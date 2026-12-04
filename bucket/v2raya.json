@@ -1,5 +1,5 @@
 {
-    "version": "2.5.16",
+    "version": "2.5.17",
     "description": "v2rayA. A web GUI client for its own Xray-based core, supporting VMess, VLESS, Shadowsocks, Trojan, TUIC, Juicity and AnyTLS protocols.",
     "homepage": "https://github.com/v2rayA/v2raya",
     "license": {
@@ -17,22 +17,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_windows_x64_2.5.16.exe#/v2raya.exe",
-                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_windows_x64_2.5.16.exe#/v2raya_core.exe"
+                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/v2raya_windows_x64_2.5.17.exe#/v2raya.exe",
+                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/v2raya_core_windows_x64_2.5.17.exe#/v2raya_core.exe"
             ],
             "hash": [
-                "dde4dc68fa76c047e30e660901644fca140377eb82a8b4fa008476e5d8fc8c8b",
-                "1fdb2614f83202928a3d84b9fd0b808871ef2f675c8f3d08bcf2dc726404c041"
+                "8948adc7a9ac7fdc6b798f5a183b518b5a204acddade86ff6c556ed5d311a0c6",
+                "454c751cbdaa0a5ffa1b6823fa38c7472e520eb8ee6780548b974b9e8c67b94a"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_windows_arm64_2.5.16.exe#/v2raya.exe",
-                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_windows_arm64_2.5.16.exe#/v2raya_core.exe"
+                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/v2raya_windows_arm64_2.5.17.exe#/v2raya.exe",
+                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/v2raya_core_windows_arm64_2.5.17.exe#/v2raya_core.exe"
             ],
             "hash": [
-                "1291431d9b9136f70699ec19c6930be58f90170a555393a07f25ddde424ac11d",
-                "594b4675c37f3f734e3f6ba418ab9a6a879d77e396a29e274774c7cc9391b9d6"
+                "5bb0f6e4dc7f81b8e9c91b131a39192a726aa77700d0ad6ea2d69f90d9d153a1",
+                "be8bc4fb0daa960c50c8148f70a8e10f0a152d4ab8666157cd8bd186e1d47901"
             ]
         }
     },
