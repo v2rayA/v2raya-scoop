@@ -1,5 +1,5 @@
 {
-    "version": "2.5.17",
+    "version": "2.5.18",
     "description": "v2rayA(stable version, inno installer). A web GUI client for its own Xray-based core, supporting VMess, VLESS, Shadowsocks, Trojan, TUIC, Juicity and AnyTLS protocols.",
     "homepage": "https://github.com/v2rayA/v2raya",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/installer_windows_inno_x64_2.5.17.exe#/v2rayA.exe",
-            "hash": "e3b9537a730f1e9324691b53886cc0bdcac6f77d41652760e02911f31773f0ca"
+            "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.18/installer_windows_inno_x64_2.5.18.exe#/v2rayA.exe",
+            "hash": "f02095e4b2bcf6cd3986531418401f5d1f7d438d32e29b15a897b7d496fafdae"
         },
         "arm64": {
-            "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/installer_windows_inno_arm64_2.5.17.exe#/v2rayA.exe",
-            "hash": "4928934771cc6c150d7bb4e82fe2756ae6d977b8090e66c4eb6593479f75ccbb"
+            "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.18/installer_windows_inno_arm64_2.5.18.exe#/v2rayA.exe",
+            "hash": "754154b9191f60d86bf570e04be18f2a3469cef338ab308f458b8915d0604523"
         }
     },
     "installer": {
