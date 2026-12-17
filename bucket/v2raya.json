@@ -1,5 +1,5 @@
 {
-    "version": "2.5.17",
+    "version": "2.5.18",
     "description": "v2rayA. A web GUI client for its own Xray-based core, supporting VMess, VLESS, Shadowsocks, Trojan, TUIC, Juicity and AnyTLS protocols.",
     "homepage": "https://github.com/v2rayA/v2raya",
     "license": {
@@ -17,22 +17,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/v2raya_windows_x64_2.5.17.exe#/v2raya.exe",
-                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/v2raya_core_windows_x64_2.5.17.exe#/v2raya_core.exe"
+                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.18/v2raya_windows_x64_2.5.18.exe#/v2raya.exe",
+                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.18/v2raya_core_windows_x64_2.5.18.exe#/v2raya_core.exe"
             ],
             "hash": [
-                "8948adc7a9ac7fdc6b798f5a183b518b5a204acddade86ff6c556ed5d311a0c6",
-                "454c751cbdaa0a5ffa1b6823fa38c7472e520eb8ee6780548b974b9e8c67b94a"
+                "9ffb8932e64ebb1940b7002c6423747b1eb6d76c87212a557f3142d9363bcb8e",
+                "d2ad24d864dc88cd7c74c503efa81611c0bdd575bf702be8ff835cabbf0c09c0"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/v2raya_windows_arm64_2.5.17.exe#/v2raya.exe",
-                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.17/v2raya_core_windows_arm64_2.5.17.exe#/v2raya_core.exe"
+                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.18/v2raya_windows_arm64_2.5.18.exe#/v2raya.exe",
+                "https://github.com/v2rayA/v2rayA/releases/download/v2.5.18/v2raya_core_windows_arm64_2.5.18.exe#/v2raya_core.exe"
             ],
             "hash": [
-                "5bb0f6e4dc7f81b8e9c91b131a39192a726aa77700d0ad6ea2d69f90d9d153a1",
-                "be8bc4fb0daa960c50c8148f70a8e10f0a152d4ab8666157cd8bd186e1d47901"
+                "c61c11cde2a0e64e9a93a6a4ca80190955d1d11bfbcb6219d113f91b49fdd996",
+                "046eb6e6c3bd0db0a8e105015a95e3e122982522f72a9b62708ecaaac9121e6f"
             ]
         }
     },
