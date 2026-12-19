@@ -1,5 +1,5 @@
 {
-    "version": "202612182203",
+    "version": "202612192203",
     "description": "Data files from Loyalsoldier/v2ray-rules-dat, works for v2ray, Xray and v2rayA.",
     "homepage": "https://github.com/Loyalsoldier/v2ray-rules-dat",
     "license": {
@@ -7,12 +7,12 @@
         "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/raw/master/LICENSE"
     },
     "url": [
-        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612182203/geoip.dat",
-        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612182203/geosite.dat"
+        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geoip.dat",
+        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat"
     ],
     "hash": [
         "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef",
-        "c2ca0b42b2589dc224db3c9d7edc98c724b27e728b54207866a0689383b3a174"
+        "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
     ],
     "env_set": {
         "V2RAYA_V2RAY_ASSETSDIR": "$dir"
